@@ -1,0 +1,8 @@
+{
+  "workspace": [
+    "./packages/server"
+  ],
+  "tasks": {},
+  "imports": {},
+  "nodeModulesDir": "auto"
+}
