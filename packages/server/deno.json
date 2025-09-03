@@ -1,6 +1,0 @@
-{
-  "tasks": {
-    "compile-server-runtime": "deno compile --include ./../../apps/**/dist/ --output ./build/server ./src/main.ts"
-  },
-  "imports": {}
-}

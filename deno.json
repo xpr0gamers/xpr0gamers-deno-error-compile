@@ -1,8 +1,11 @@
 {
-  "workspace": [
-    "./packages/server"
-  ],
-  "tasks": {},
-  "imports": {},
-  "nodeModulesDir": "auto"
+  "tasks": {
+    "bundle-server-runtime": "deno bundle --format=esm --output ./build/server.js --unstable-unsafe-proto --unstable-raw-imports ./src/main.ts",
+    "compile-server-runtime": "deno compile --no-check --allow-env --allow-sys --output ./build/server ./build/server.js"
+  },
+  "imports": {
+    "@fastify/swagger": "npm:@fastify/swagger@^9.5.1",
+    "@fastify/swagger-ui": "npm:@fastify/swagger-ui@^5.2.3",
+    "fastify": "npm:fastify@^5.5.0"
+  }
 }
